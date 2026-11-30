@@ -14,4 +14,4 @@ results/retrieval/index_embeddings.npy
 
 # Local app logs and test scratch files
 data/review_log.csv
-tests/fake/
+tests/fake/.DS_Store
