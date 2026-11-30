@@ -1,0 +1,447 @@
+{
+ "note": "Gold calls written by the project author; relative dates resolved with last data year = 2026.",
+ "last_year": 2026,
+ "questions": [
+  {
+   "id": 1,
+   "question": "What were the top 3 accident categories in 2025?",
+   "gold": {
+    "function": "top_categories",
+    "args": {
+     "n": 3,
+     "year": 2025
+    }
+   }
+  },
+  {
+   "id": 2,
+   "question": "List the five most common accident types in coal mines in 2023",
+   "gold": {
+    "function": "top_categories",
+    "args": {
+     "n": 5,
+     "year": 2023,
+     "mine_type": "Coal"
+    }
+   }
+  },
+  {
+   "id": 3,
+   "question": "Which accident categories were most frequent between 2015 and 2020?",
+   "gold": {
+    "function": "top_categories",
+    "args": {
+     "year_from": 2015,
+     "year_to": 2020
+    }
+   }
+  },
+  {
+   "id": 4,
+   "question": "What causes most accidents in metal/nonmetal mines?",
+   "gold": {
+    "function": "top_categories",
+    "args": {
+     "mine_type": "Metal/Nonmetal"
+    }
+   }
+  },
+  {
+   "id": 5,
+   "question": "Top 10 categories over the last 5 years",
+   "gold": {
+    "function": "top_categories",
+    "args": {
+     "n": 10,
+     "year_from": 2022,
+     "year_to": 2026
+    }
+   }
+  },
+  {
+   "id": 6,
+   "question": "What were the leading causes of injuries in 2010?",
+   "gold": {
+    "function": "top_categories",
+    "args": {
+     "year": 2010
+    }
+   }
+  },
+  {
+   "id": 7,
+   "question": "Most common accident classifications at coal operations since 2018",
+   "gold": {
+    "function": "top_categories",
+    "args": {
+     "year_from": 2018,
+     "year_to": 2026,
+     "mine_type": "Coal"
+    }
+   }
+  },
+  {
+   "id": 8,
+   "question": "Give me the top two accident categories for 2021",
+   "gold": {
+    "function": "top_categories",
+    "args": {
+     "n": 2,
+     "year": 2021
+    }
+   }
+  },
+  {
+   "id": 9,
+   "question": "How have machinery incidents changed from 2020 to 2025?",
+   "gold": {
+    "function": "category_trend",
+    "args": {
+     "category": "MACHINERY",
+     "year_from": 2020,
+     "year_to": 2025
+    }
+   }
+  },
+  {
+   "id": 10,
+   "question": "Show the trend in powered haulage accidents since 2010",
+   "gold": {
+    "function": "category_trend",
+    "args": {
+     "category": "POWERED HAULAGE",
+     "year_from": 2010,
+     "year_to": 2026
+    }
+   }
+  },
+  {
+   "id": 11,
+   "question": "Are slip and fall accidents increasing?",
+   "gold": {
+    "function": "category_trend",
+    "args": {
+     "category": "SLIP OR FALL OF PERSON"
+    }
+   }
+  },
+  {
+   "id": 12,
+   "question": "How did roof fall reports in coal mines change between 2005 and 2015?",
+   "gold": {
+    "function": "category_trend",
+    "args": {
+     "category": "FALL OF ROOF OR BACK",
+     "year_from": 2005,
+     "year_to": 2015,
+     "mine_type": "Coal"
+    }
+   }
+  },
+  {
+   "id": 13,
+   "question": "Plot electrical accidents per year from 2000 to 2026",
+   "gold": {
+    "function": "category_trend",
+    "args": {
+     "category": "ELECTRICAL",
+     "year_from": 2000,
+     "year_to": 2026
+    }
+   }
+  },
+  {
+   "id": 14,
+   "question": "Is hoisting getting safer over the last 10 years?",
+   "gold": {
+    "function": "category_trend",
+    "args": {
+     "category": "HOISTING",
+     "year_from": 2017,
+     "year_to": 2026
+    }
+   }
+  },
+  {
+   "id": 15,
+   "question": "Year by year, how many hand tool injuries were reported between 2012 and 2022?",
+   "gold": {
+    "function": "category_trend",
+    "args": {
+     "category": "HANDTOOLS (NONPOWERED)",
+     "year_from": 2012,
+     "year_to": 2022
+    }
+   }
+  },
+  {
+   "id": 16,
+   "question": "What is the trend for fire incidents in metal mines?",
+   "gold": {
+    "function": "category_trend",
+    "args": {
+     "category": "FIRE",
+     "mine_type": "Metal/Nonmetal"
+    }
+   }
+  },
+  {
+   "id": 17,
+   "question": "How many electrical incidents were recorded in 2024?",
+   "gold": {
+    "function": "count_reports",
+    "args": {
+     "category": "ELECTRICAL",
+     "year": 2024
+    }
+   }
+  },
+  {
+   "id": 18,
+   "question": "How many accident reports were filed in 2023?",
+   "gold": {
+    "function": "count_reports",
+    "args": {
+     "year": 2023
+    }
+   }
+  },
+  {
+   "id": 19,
+   "question": "How many fatal accidents were there in coal mines in 2022?",
+   "gold": {
+    "function": "count_reports",
+    "args": {
+     "year": 2022,
+     "mine_type": "Coal",
+     "fatal_only": true
+    }
+   }
+  },
+  {
+   "id": 20,
+   "question": "Total number of machinery accidents between 2018 and 2020",
+   "gold": {
+    "function": "count_reports",
+    "args": {
+     "category": "MACHINERY",
+     "year_from": 2018,
+     "year_to": 2020
+    }
+   }
+  },
+  {
+   "id": 21,
+   "question": "How many fires were reported in coal mines?",
+   "gold": {
+    "function": "count_reports",
+    "args": {
+     "category": "FIRE",
+     "mine_type": "Coal"
+    }
+   }
+  },
+  {
+   "id": 22,
+   "question": "Number of powered haulage fatalities in 2025",
+   "gold": {
+    "function": "count_reports",
+    "args": {
+     "category": "POWERED HAULAGE",
+     "year": 2025,
+     "fatal_only": true
+    }
+   }
+  },
+  {
+   "id": 23,
+   "question": "How many reports involved entrapment since 2015?",
+   "gold": {
+    "function": "count_reports",
+    "args": {
+     "category": "ENTRAPMENT",
+     "year_from": 2015,
+     "year_to": 2026
+    }
+   }
+  },
+  {
+   "id": 24,
+   "question": "Count black lung cases in 2019",
+   "gold": {
+    "function": "count_reports",
+    "args": {
+     "category": "DUST DISEASE OF LUNGS",
+     "year": 2019
+    }
+   }
+  },
+  {
+   "id": 25,
+   "question": "How many miners died in 2024?",
+   "gold": {
+    "function": "count_reports",
+    "args": {
+     "year": 2024,
+     "fatal_only": true
+    }
+   }
+  },
+  {
+   "id": 26,
+   "question": "How many accidents happened in metal/nonmetal mines last year?",
+   "gold": {
+    "function": "count_reports",
+    "args": {
+     "year": 2025,
+     "mine_type": "Metal/Nonmetal"
+    }
+   }
+  },
+  {
+   "id": 27,
+   "question": "Compare accidents in coal and metal/nonmetal mining.",
+   "gold": {
+    "function": "compare_mine_types",
+    "args": {}
+   }
+  },
+  {
+   "id": 28,
+   "question": "How do accident categories differ between coal and metal mines since 2020?",
+   "gold": {
+    "function": "compare_mine_types",
+    "args": {
+     "year_from": 2020,
+     "year_to": 2026
+    }
+   }
+  },
+  {
+   "id": 29,
+   "question": "Coal versus metal/nonmetal accident profile in 2024",
+   "gold": {
+    "function": "compare_mine_types",
+    "args": {
+     "year": 2024
+    }
+   }
+  },
+  {
+   "id": 30,
+   "question": "Contrast coal and non-metal mines for the top 5 categories",
+   "gold": {
+    "function": "compare_mine_types",
+    "args": {
+     "n": 5
+    }
+   }
+  },
+  {
+   "id": 31,
+   "question": "Which accident types are more common in coal than in metal mines from 2010 to 2015?",
+   "gold": {
+    "function": "compare_mine_types",
+    "args": {
+     "year_from": 2010,
+     "year_to": 2015
+    }
+   }
+  },
+  {
+   "id": 32,
+   "question": "Which categories had the most reported fatalities?",
+   "gold": {
+    "function": "fatalities_by_category",
+    "args": {}
+   }
+  },
+  {
+   "id": 33,
+   "question": "What were the deadliest accident categories in 2025?",
+   "gold": {
+    "function": "fatalities_by_category",
+    "args": {
+     "year": 2025
+    }
+   }
+  },
+  {
+   "id": 34,
+   "question": "Top 3 causes of fatal accidents in coal mines since 2015",
+   "gold": {
+    "function": "fatalities_by_category",
+    "args": {
+     "n": 3,
+     "year_from": 2015,
+     "year_to": 2026,
+     "mine_type": "Coal"
+    }
+   }
+  },
+  {
+   "id": 35,
+   "question": "Which accident types killed the most miners over the last 10 years?",
+   "gold": {
+    "function": "fatalities_by_category",
+    "args": {
+     "year_from": 2017,
+     "year_to": 2026
+    }
+   }
+  },
+  {
+   "id": 36,
+   "question": "Fatalities by category in metal/nonmetal mines between 2000 and 2010",
+   "gold": {
+    "function": "fatalities_by_category",
+    "args": {
+     "year_from": 2000,
+     "year_to": 2010,
+     "mine_type": "Metal/Nonmetal"
+    }
+   }
+  },
+  {
+   "id": 37,
+   "question": "What's behind most mining deaths?",
+   "gold": {
+    "function": "fatalities_by_category",
+    "args": {}
+   }
+  },
+  {
+   "id": 38,
+   "question": "Which categories produced the most fatal injuries in 2023?",
+   "gold": {
+    "function": "fatalities_by_category",
+    "args": {
+     "year": 2023
+    }
+   }
+  },
+  {
+   "id": 39,
+   "question": "how many electical acidents in 2021",
+   "gold": {
+    "function": "count_reports",
+    "args": {
+     "category": "ELECTRICAL",
+     "year": 2021
+    }
+   }
+  },
+  {
+   "id": 40,
+   "question": "Has the number of hand tool accidents gone down since 2011?",
+   "gold": {
+    "function": "category_trend",
+    "args": {
+     "category": "HANDTOOLS (NONPOWERED)",
+     "year_from": 2011,
+     "year_to": 2026
+    }
+   }
+  }
+ ]
+}

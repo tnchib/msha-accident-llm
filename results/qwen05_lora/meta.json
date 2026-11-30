@@ -1,0 +1,20 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B",
+  "mode": "lora",
+  "lr": 0.0002,
+  "epochs": 2,
+  "batch_size": 16,
+  "max_len": 128,
+  "class_weight": "sqrt",
+  "lora_r": 16,
+  "n_train": 38096,
+  "trainable_params": 8816128,
+  "total_params": 502866816,
+  "best_val_macro_f1": 0.766432182852373,
+  "train_time_s": 6477.0,
+  "latency_ms_per_narrative_bs1": 74.33,
+  "throughput_narratives_per_s": 58.5,
+  "peak_vram_mb": 2628.0,
+  "peak_train_vram_mb": 6931.0,
+  "device": "Tesla T4"
+}

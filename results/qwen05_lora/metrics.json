@@ -1,0 +1,42 @@
+{
+  "run": "qwen05_lora",
+  "model": "Qwen/Qwen2.5-0.5B",
+  "mode": "lora",
+  "trainable_params": 8816128,
+  "total_params": 502866816,
+  "train_time_s": 6477.0,
+  "latency_ms_per_narrative_bs1": 74.33,
+  "throughput_narratives_per_s": 58.5,
+  "peak_vram_mb": 2628.0,
+  "device": "Tesla T4",
+  "val_macro_f1": 0.766432182852373,
+  "val_accuracy": 0.8000690905950427,
+  "test_macro_f1": 0.7581457566753802,
+  "test_macro_f1_95ci": [
+    0.7474948659134334,
+    0.7677559358475706
+  ],
+  "test_accuracy": 0.7942739738264326,
+  "test_weighted_f1": 0.7975064982452837,
+  "temperature": 1.3746467219781466,
+  "test_ece_before_calibration": 0.08322898542081202,
+  "test_ece_after_calibration": 0.024934681834050565,
+  "deferral": [
+    {
+      "target_accuracy": 0.9,
+      "threshold": 0.7128383643126119,
+      "test_coverage_auto": 0.7247308946357587,
+      "test_deferred_to_human": 0.2752691053642413,
+      "test_accuracy_auto": 0.8902378898064834,
+      "test_macro_f1_auto": 0.8446950712231882
+    },
+    {
+      "target_accuracy": 0.95,
+      "threshold": 0.9043348279756148,
+      "test_coverage_auto": 0.4743400777167359,
+      "test_deferred_to_human": 0.5256599222832641,
+      "test_accuracy_auto": 0.9391713747645951,
+      "test_macro_f1_auto": 0.9015397304720236
+    }
+  ]
+}

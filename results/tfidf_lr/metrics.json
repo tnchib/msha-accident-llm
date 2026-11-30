@@ -1,0 +1,42 @@
+{
+  "run": "tfidf_lr",
+  "model": "TF-IDF (word+char) + LogisticRegression",
+  "mode": "classical",
+  "trainable_params": 3175460,
+  "total_params": 3175440,
+  "train_time_s": 94.9,
+  "latency_ms_per_narrative_bs1": 0.91,
+  "throughput_narratives_per_s": 6315.8,
+  "peak_vram_mb": 0,
+  "device": "cpu",
+  "val_macro_f1": 0.7096909762829393,
+  "val_accuracy": 0.7375421020813542,
+  "test_macro_f1": 0.70445507472253,
+  "test_macro_f1_95ci": [
+    0.6934248754842911,
+    0.7144246322507127
+  ],
+  "test_accuracy": 0.7326365625977043,
+  "test_weighted_f1": 0.7408069127395452,
+  "temperature": 0.8744084918034811,
+  "test_ece_before_calibration": 0.053494815970645385,
+  "test_ece_after_calibration": 0.038762368934666266,
+  "deferral": [
+    {
+      "target_accuracy": 0.9,
+      "threshold": 0.7856602566553227,
+      "test_coverage_auto": 0.5026575550493546,
+      "test_deferred_to_human": 0.4973424449506454,
+      "test_accuracy_auto": 0.8953261062733251,
+      "test_macro_f1_auto": 0.8468378182427374
+    },
+    {
+      "target_accuracy": 0.95,
+      "threshold": 0.9511819738582952,
+      "test_coverage_auto": 0.2705346375452231,
+      "test_deferred_to_human": 0.7294653624547769,
+      "test_accuracy_auto": 0.9458477794287601,
+      "test_macro_f1_auto": 0.9020671903544359
+    }
+  ]
+}

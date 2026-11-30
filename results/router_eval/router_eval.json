@@ -1,0 +1,27 @@
+{
+  "summary": [
+    {
+      "router": "rules",
+      "n": 40,
+      "function_accuracy": 0.925,
+      "call_accuracy": 0.9,
+      "answer_accuracy": 0.9,
+      "fallback_rate": 0.0,
+      "mean_latency_s": 0.00011891942504007602
+    },
+    {
+      "router": "llm:Qwen2.5-1.5B-Instruct",
+      "n": 40,
+      "function_accuracy": 0.9,
+      "call_accuracy": 0.325,
+      "answer_accuracy": 0.325,
+      "fallback_rate": 0.0,
+      "mean_latency_s": 1.5027500509999299
+    }
+  ],
+  "mcnemar": {
+    "fixes": 2,
+    "breaks": 25,
+    "p": 5.647540092468262e-06
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "run": "embed_knn",
+  "model": "thenlper/gte-small embeddings + 10-NN vote",
+  "mode": "retrieval only (no training)",
+  "trainable_params": 0,
+  "total_params": 33360000,
+  "train_time_s": 42.8,
+  "latency_ms_per_narrative_bs1": null,
+  "peak_vram_mb": null,
+  "device": "Tesla T4",
+  "val_macro_f1": 0.6395138289876617,
+  "val_accuracy": 0.6998013645392521,
+  "test_macro_f1": 0.6207858086628537,
+  "test_macro_f1_95ci": [
+    0.608972382941678,
+    0.6304682286333338
+  ],
+  "test_accuracy": 0.6929295636249945,
+  "test_weighted_f1": 0.6795786808348435,
+  "temperature": 5.526304177994647,
+  "test_ece_before_calibration": 0.026200432252941833,
+  "test_ece_after_calibration": 0.22390083856856183,
+  "deferral": [
+    {
+      "target_accuracy": 0.9,
+      "threshold": 0.5001432560220379,
+      "test_coverage_auto": 0.37911474384742505,
+      "test_deferred_to_human": 0.620885256152575,
+      "test_accuracy_auto": 0.8983270499528746,
+      "test_macro_f1_auto": 0.7378409559607354
+    },
+    {
+      "target_accuracy": 0.95,
+      "threshold": 0.5611185286565571,
+      "test_coverage_auto": 0.2318995935504042,
+      "test_deferred_to_human": 0.7681004064495958,
+      "test_accuracy_auto": 0.9439522342064715,
+      "test_macro_f1_auto": 0.7637572096129591
+    }
+  ]
+}

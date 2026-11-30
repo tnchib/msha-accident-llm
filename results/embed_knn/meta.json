@@ -1,0 +1,10 @@
+{
+  "model": "thenlper/gte-small embeddings + 10-NN vote",
+  "mode": "retrieval only (no training)",
+  "trainable_params": 0,
+  "total_params": 33360000,
+  "train_time_s": 42.8,
+  "latency_ms_per_narrative_bs1": null,
+  "peak_vram_mb": null,
+  "device": "Tesla T4"
+}

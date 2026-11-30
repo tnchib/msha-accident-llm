@@ -1,0 +1,10 @@
+# Everything in requirements.txt plus the packages for training, evaluation and the LLM features
+# (GPT-2 / Qwen + LoRA classifiers, zero-shot and RAG prompting, dense retrieval, LLM router).
+-r requirements.txt
+matplotlib>=3.7
+tabulate>=0.9
+torch>=2.2
+transformers>=4.45
+peft>=0.12  # if peft complains about torchao: pip uninstall torchao
+accelerate>=0.30
+faiss-cpu>=1.8  # optional: exact search falls back to numpy

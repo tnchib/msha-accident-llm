@@ -1,0 +1,17 @@
+# Python environment and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Raw data (download from MSHA instead) and large model files
+data/raw/
+*.joblib
+!results/tfidf_lr/model.joblib
+*.pt
+*.safetensors
+results/*/model/
+results/retrieval/index_embeddings.npy
+
+# Local app logs and test scratch files
+data/review_log.csv
+tests/fake/

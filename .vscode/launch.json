@@ -1,0 +1,102 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1. Check setup (health check)",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "program": "${workspaceFolder}/check_setup.py"
+    },
+    {
+      "name": "2. Run the app (Streamlit)",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "module": "streamlit",
+      "args": [
+        "run",
+        "app/app.py"
+      ]
+    },
+    {
+      "name": "3. Assistant router evaluation (rules)",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "program": "${workspaceFolder}/src/eval_router.py"
+    },
+    {
+      "name": "4. Rebuild TF-IDF baseline",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "program": "${workspaceFolder}/src/baseline_tfidf.py",
+      "args": [
+        "--data",
+        "data/processed",
+        "--out",
+        "results/tfidf_lr"
+      ]
+    },
+    {
+      "name": "5. Evaluate baseline",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "program": "${workspaceFolder}/src/evaluate.py",
+      "args": [
+        "--data",
+        "data/processed",
+        "--run",
+        "results/tfidf_lr"
+      ]
+    },
+    {
+      "name": "6. Prepare data from data/raw/Accidents.zip",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "program": "${workspaceFolder}/src/prepare_data.py",
+      "args": [
+        "--src",
+        "data/raw/Accidents.zip",
+        "--out",
+        "data/processed"
+      ]
+    },
+    {
+      "name": "7. GPT-2 head-only training (small test, GPU)",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "program": "${workspaceFolder}/src/train_classifier.py",
+      "args": [
+        "--model",
+        "gpt2",
+        "--mode",
+        "head",
+        "--epochs",
+        "1",
+        "--max_train",
+        "2000",
+        "--out",
+        "results/gpt2_head_test"
+      ]
+    }
+  ]
+}

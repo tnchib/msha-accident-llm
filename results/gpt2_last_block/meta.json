@@ -1,0 +1,20 @@
+{
+  "model": "gpt2",
+  "mode": "last_block",
+  "lr": 5e-05,
+  "epochs": 3,
+  "batch_size": 16,
+  "max_len": 128,
+  "class_weight": "sqrt",
+  "lora_r": null,
+  "n_train": 38096,
+  "trainable_params": 7104768,
+  "total_params": 124455168,
+  "best_val_macro_f1": 0.604716185833707,
+  "train_time_s": 1317.5,
+  "latency_ms_per_narrative_bs1": 15.62,
+  "throughput_narratives_per_s": 244.8,
+  "peak_vram_mb": 1191.0,
+  "peak_train_vram_mb": 1191.0,
+  "device": "Tesla T4"
+}

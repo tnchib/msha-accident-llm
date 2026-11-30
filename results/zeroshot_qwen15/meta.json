@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "mode": "0-shot prompting (no training)",
+  "trainable_params": 0,
+  "total_params": 1543714304,
+  "train_time_s": 0,
+  "latency_ms_per_narrative_bs1": 76.6,
+  "throughput_narratives_per_s": 18.1,
+  "peak_vram_mb": 4818,
+  "device": "Tesla T4",
+  "n_test": 3000,
+  "example_prompt": "<|im_start|>system\nYou are a mine safety analyst who codes accident reports for the US Mine Safety and Health Administration (MSHA). Classify each report by the circumstance that most directly contributed to the accident. Answer with the single letter of the correct category.<|im_end|>\n<|im_start|>user\nCategories:\nA. Disorders (Physical Agents)\nB. Disorders (Repeated Trauma)\nC. Dust Disease Of Lungs\nD. Electrical\nE. Entrapment\nF. Exploding Vessels Under Pressure\nG. Fall Of Face/Rib/Pillar/Side/Highwall\nH. Fall Of Roof Or Back\nI. Falling/Sliding/Rolling Materials\nJ. Fire\nK. Handling Of Materials\nL. Handtools (Nonpowered)\nM. Hoisting\nN. Ignition Or Explosion Of Gas Or Dust\nO. Machinery\nP. Other\nQ. Powered Haulage\nR. Slip Or Fall Of Person\nS. Stepping Or Kneeling On Object\nT. Striking Or Bumping\n\nReport: EE was removing a hydraulic line near the brake accumulator on an 834K with the cab removed. When the line came loose, pressure inside the line caused hydraulic oil to hit the EE in the face. The EE's safety glasses took the brunt of the impact but some hydraulic oil still got in the EE's right eye.\nAnswer with one letter.<|im_end|>\n<|im_start|>assistant\n"
+}

@@ -1,0 +1,36 @@
+{
+  "run": "zeroshot_qwen15",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "mode": "0-shot prompting (no training)",
+  "trainable_params": 0,
+  "total_params": 1543714304,
+  "train_time_s": 0,
+  "latency_ms_per_narrative_bs1": 76.6,
+  "throughput_narratives_per_s": 18.1,
+  "peak_vram_mb": 4818,
+  "device": "Tesla T4",
+  "val_macro_f1": 0.16212936370831266,
+  "val_accuracy": 0.235,
+  "test_macro_f1": 0.16590505385181797,
+  "test_macro_f1_95ci": [
+    0.14303513139020888,
+    0.18759658745843436
+  ],
+  "test_accuracy": 0.22833333333333333,
+  "test_weighted_f1": 0.18075991250190088,
+  "temperature": 3.3795627002875497,
+  "test_ece_before_calibration": 0.5188036061094938,
+  "test_ece_after_calibration": 0.1110484074674173,
+  "deferral": [
+    {
+      "target_accuracy": 0.9,
+      "threshold": null,
+      "note": "target not reachable on val"
+    },
+    {
+      "target_accuracy": 0.95,
+      "threshold": null,
+      "note": "target not reachable on val"
+    }
+  ]
+}

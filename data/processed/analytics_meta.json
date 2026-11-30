@@ -1,0 +1,7 @@
+{
+  "rows": 276013,
+  "first_year": 2000,
+  "last_year": 2026,
+  "latest_accident_date": "2026-11-16",
+  "note": "Counts are reports to MSHA, not injury rates (no hours-worked denominator)."
+}

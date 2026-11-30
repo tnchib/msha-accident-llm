@@ -1,0 +1,42 @@
+{
+  "run": "gpt2_head",
+  "model": "gpt2",
+  "mode": "head",
+  "trainable_params": 15360,
+  "total_params": 124455168,
+  "train_time_s": 786.4,
+  "latency_ms_per_narrative_bs1": 16.21,
+  "throughput_narratives_per_s": 244.8,
+  "peak_vram_mb": 1126.0,
+  "device": "Tesla T4",
+  "val_macro_f1": 0.454437038018596,
+  "val_accuracy": 0.481734173935573,
+  "test_macro_f1": 0.455670682736408,
+  "test_macro_f1_95ci": [
+    0.44352326383483787,
+    0.46647366272096924
+  ],
+  "test_accuracy": 0.4748760552056814,
+  "test_weighted_f1": 0.46232283932348,
+  "temperature": 0.7501793768974659,
+  "test_ece_before_calibration": 0.07903088978758555,
+  "test_ece_after_calibration": 0.03744994890587897,
+  "deferral": [
+    {
+      "target_accuracy": 0.9,
+      "threshold": 0.8729053634919064,
+      "test_coverage_auto": 0.10134441020143821,
+      "test_deferred_to_human": 0.8986555897985617,
+      "test_accuracy_auto": 0.9127368884971353,
+      "test_macro_f1_auto": 0.6416146264919736
+    },
+    {
+      "target_accuracy": 0.95,
+      "threshold": 0.9529131668181964,
+      "test_coverage_auto": 0.06427263388271026,
+      "test_deferred_to_human": 0.9357273661172898,
+      "test_accuracy_auto": 0.9583043780403058,
+      "test_macro_f1_auto": 0.656677068482827
+    }
+  ]
+}

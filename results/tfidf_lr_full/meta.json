@@ -1,0 +1,13 @@
+{
+  "model": "TF-IDF (word+char) + LogisticRegression",
+  "mode": "classical",
+  "train_file": "train_full.csv",
+  "n_train": 80607,
+  "trainable_params": 4744100,
+  "total_params": 4744080,
+  "train_time_s": 224.4,
+  "latency_ms_per_narrative_bs1": 1.03,
+  "throughput_narratives_per_s": 5255.8,
+  "peak_vram_mb": 0,
+  "device": "cpu"
+}

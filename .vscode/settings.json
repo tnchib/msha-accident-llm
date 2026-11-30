@@ -1,0 +1,10 @@
+{
+  "python.terminal.activateEnvironment": true,
+  "files.exclude": {
+    "**/__pycache__": true
+  },
+  "python.analysis.extraPaths": [
+    "./app",
+    "./src"
+  ]
+}

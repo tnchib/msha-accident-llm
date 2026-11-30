@@ -1,0 +1,42 @@
+{
+  "run": "rag5_qwen15",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "mode": "retrieval-augmented 5-shot prompting (no training)",
+  "trainable_params": 0,
+  "total_params": 1543714304,
+  "train_time_s": 0,
+  "latency_ms_per_narrative_bs1": 152.4,
+  "throughput_narratives_per_s": 7.9,
+  "peak_vram_mb": 7107,
+  "device": "Tesla T4",
+  "val_macro_f1": 0.4179836178569464,
+  "val_accuracy": 0.509,
+  "test_macro_f1": 0.42508170506617693,
+  "test_macro_f1_95ci": [
+    0.3971233099076843,
+    0.4488763358864758
+  ],
+  "test_accuracy": 0.505,
+  "test_weighted_f1": 0.4880362157915327,
+  "temperature": 1.7700676396643107,
+  "test_ece_before_calibration": 0.21154781500804817,
+  "test_ece_after_calibration": 0.03802420551874015,
+  "deferral": [
+    {
+      "target_accuracy": 0.9,
+      "threshold": 0.8964223171621097,
+      "test_coverage_auto": 0.09033333333333333,
+      "test_deferred_to_human": 0.9096666666666666,
+      "test_accuracy_auto": 0.9003690036900369,
+      "test_macro_f1_auto": 0.7378450678062252
+    },
+    {
+      "target_accuracy": 0.95,
+      "threshold": 0.931923129261855,
+      "test_coverage_auto": 0.059333333333333335,
+      "test_deferred_to_human": 0.9406666666666667,
+      "test_accuracy_auto": 0.9662921348314607,
+      "test_macro_f1_auto": 0.8857582267356704
+    }
+  ]
+}

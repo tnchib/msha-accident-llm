@@ -1,0 +1,9 @@
+# Packages to run the Streamlit app (Mining Safety AI). Streamlit Community Cloud installs this file.
+# Versions are pinned: results/tfidf_lr/model.joblib was saved with scikit-learn 1.9.1.
+# To train models or run the LLM experiments, install requirements-train.txt instead.
+streamlit==1.67.0
+pandas==3.1.1
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+joblib==1.6.0

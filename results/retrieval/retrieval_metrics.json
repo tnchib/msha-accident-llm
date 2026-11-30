@@ -1,0 +1,34 @@
+{
+  "embedding_model": "thenlper/gte-small",
+  "index": "train_full (training years only)",
+  "index_size": 80607,
+  "search_engine": "faiss.IndexFlatIP",
+  "embed_time_s": 42.8,
+  "search_ms_per_query": 0.3,
+  "val": {
+    "mrr_first_same_class": 0.736290218725693,
+    "label_precision@1": 0.6272562397443648,
+    "hit@1": 0.6272562397443648,
+    "label_precision@3": 0.6081411751158707,
+    "hit@3": 0.8204508161326539,
+    "label_precision@5": 0.5965800155453839,
+    "hit@5": 0.8806459970636498,
+    "label_precision@10": 0.5803178167371966,
+    "hit@10": 0.9288366871059677,
+    "label_precision@20": 0.561356766560152,
+    "hit@20": 0.9618274462388807
+  },
+  "test": {
+    "mrr_first_same_class": 0.7317131388667998,
+    "label_precision@1": 0.624324445039975,
+    "hit@1": 0.624324445039975,
+    "label_precision@3": 0.6016942843956109,
+    "hit@3": 0.8131671803117603,
+    "label_precision@5": 0.5927285720666399,
+    "hit@5": 0.8702041180937067,
+    "label_precision@10": 0.5753584349457322,
+    "hit@10": 0.9247398275939077,
+    "label_precision@20": 0.5574791192103264,
+    "hit@20": 0.9599356827013266
+  }
+}
